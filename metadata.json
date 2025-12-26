@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Vocab Master",
+  "description": "An AI-powered vocabulary learning app that extracts word lists from photos and provides interactive typing tests to accelerate memorization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
